@@ -1,0 +1,21 @@
+.progress-container {
+  width: 100%;
+}
+
+.option-label {
+  transition: all var(--transition-fast);
+}
+
+.option-label:hover {
+  background-color: #F3F4F6 !important;
+  border-color: #D1D5DB !important;
+}
+
+.option-label.selected {
+  background-color: rgba(79, 70, 229, 0.05) !important;
+  border-color: var(--primary) !important;
+}
+
+.option-label.selected:hover {
+  background-color: rgba(79, 70, 229, 0.1) !important;
+}
